@@ -1,5 +1,4 @@
-
-/* =========================================================
+ /* =========================================================
    ESTILOS GENERALES
 ========================================================= */
 
@@ -12,9 +11,10 @@ main {
     display: flex;
     justify-content: center;
     align-items: flex-start;
-    padding: 1.5rem;
+    padding: 1rem;
     min-height: 80vh;
 }
+
 
 /* =========================================================
    CONTENEDOR DE REPORTES
@@ -25,9 +25,10 @@ main {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 2rem;
     width: 100%;
-    max-width: 1450px;
-    margin: 1.5rem auto 2.5rem;
+    max-width: 1200px;
+    margin: 2rem auto;
 }
+
 
 /* =========================================================
    TARJETAS
@@ -36,67 +37,48 @@ main {
 .custom-card {
     display: flex;
     flex-direction: column;
-    min-width: 0;
+    background-color: #fff;
+    border-radius: 15px;
     overflow: hidden;
 
-    background-color: #FFFFFF;
-    border-radius: 16px;
-
-    border: 1px solid #EEEEEE;
-
-    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.10);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
 
     transition:
         transform 0.3s ease,
         box-shadow 0.3s ease;
+
+    min-width: 0;
 }
 
 .custom-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.16);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }
 
+
 /* =========================================================
-   IMÁGENES
+   IMÁGENES DE LOS REPORTES
 ========================================================= */
 
-.imagen-reporte {
+.custom-card img {
     width: 100%;
-    aspect-ratio: 16 / 9;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    padding: 12px;
-
-    background-color: #FFFFFF;
-    overflow: hidden;
-}
-
-.imagen-reporte img {
-    width: 100%;
-    height: 100%;
-
+    height: auto;
+    aspect-ratio: 16 / 10;
     object-fit: contain;
-
     display: block;
-
-    transition: transform 0.4s ease;
+    background-color: #fff;
 }
 
-.custom-card:hover .imagen-reporte img {
-    transform: scale(1.025);
-}
 
 /* =========================================================
-   CUERPO DE LAS TARJETAS
+   CUERPO DE LA TARJETA
 ========================================================= */
 
 .custom-card .card-body {
-    padding: 1.5rem 1.75rem 1.75rem;
+    padding: 1.5rem;
 
-    background-color: #F8F9FA;
+    text-align: center;
+    background-color: #f8f9fa;
 
     flex-grow: 1;
 
@@ -104,177 +86,206 @@ main {
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
-
-    text-align: center;
-    gap: 12px;
 }
 
-.custom-card h2 {
-    width: 100%;
-
-    font-size: 1.3rem;
-    font-weight: 600;
-
-    color: #333333;
-
-    margin: 0;
-}
-
-.custom-card p {
-    width: 100%;
-
-    font-size: 1rem;
-    color: #555555;
-
-    line-height: 1.6;
-
-    margin: 0;
-    flex-grow: 1;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    min-height: 55px;
-}
 
 /* =========================================================
-   BOTONES
+   TEXTO
 ========================================================= */
 
-.custom-card .btn {
+.custom-card p {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.5;
+
+    margin: 0 0 1.5rem 0;
+
+    width: 100%;
+}
+
+
+/* =========================================================
+   BOTÓN
+========================================================= */
+
+.btn {
     background-color: #424242;
-    color: #FFFFFF;
+    color: white;
 
     border: none;
-    border-radius: 10px;
+    padding: 0.75rem 1.5rem;
 
-    padding: 0.8rem 1.5rem;
+    border-radius: 10px;
 
     font-weight: 600;
     font-size: 1rem;
-
-    width: 175px;
-    max-width: 100%;
 
     cursor: pointer;
 
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.10);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 
     transition: all 0.3s ease;
-}
 
-.custom-card .btn:hover {
-    background-color: #070707;
-    color: #FFFFFF;
-
-    transform: translateY(-2px);
-
-    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.18);
-}
-
-.custom-card .btn:focus-visible {
-    outline: 2px solid #424242;
-    outline-offset: 3px;
-}
-
-/* =========================================================
-   VENTANA DE POWER BI
-========================================================= */
-
-#modalReporte .modal-dialog {
-    width: 95%;
-    max-width: 1500px;
-}
-
-#modalReporte .modal-content {
-    height: 90vh;
-
-    border: none;
-    border-radius: 14px;
-
-    overflow: hidden;
-
-    background-color: #FFFFFF;
-
-    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
-}
-
-#modalReporte .modal-header {
-    min-height: 65px;
-
-    padding: 0.8rem 1.25rem;
-
-    background-color: #F8F9FA;
-
-    border-bottom: 1px solid #E5E5E5;
-}
-
-#modalReporte .modal-title {
-    font-size: 1.15rem;
-    font-weight: 600;
-    color: #333333;
-}
-
-#modalReporte .modal-body {
-    flex: 1;
-    min-height: 0;
-
-    overflow: hidden;
-
-    background-color: #FFFFFF;
-}
-
-#iframeReporte {
-    width: 100%;
-    height: 100%;
+    text-align: center;
+    text-decoration: none;
 
     display: block;
 
-    border: none;
-    background-color: #FFFFFF;
+    width: 140px;
+    max-width: 100%;
 }
 
-/* =========================================================
-   BOTÓN DE PANTALLA COMPLETA
-========================================================= */
-
-#modalReporte .btn-pantalla {
-    width: auto;
-
-    padding: 0.5rem 0.9rem;
-
-    background-color: #424242;
-    color: #FFFFFF;
-
-    border: none;
-    border-radius: 7px;
-
-    font-size: 0.85rem;
-    font-weight: 600;
-
-    white-space: nowrap;
-}
-
-#modalReporte .btn-pantalla:hover {
+.btn:hover {
     background-color: #070707;
-    color: #FFFFFF;
+    transform: scale(1.05);
 }
+
 
 /* =========================================================
-   MODAL EN PANTALLA COMPLETA
+   TABLET
 ========================================================= */
 
-#modalReporte .modal-dialog.modal-fullscreen {
-    width: 100%;
-    max-width: none;
-    margin: 0;
+@media (max-width: 992px) {
+
+    main {
+        padding: 1rem;
+    }
+
+    .contenedor {
+        gap: 1.5rem;
+        margin: 1rem auto;
+    }
+
+    .custom-card .card-body {
+        padding: 1.25rem;
+    }
+
+    .custom-card p {
+        font-size: 0.95rem;
+    }
+
+    .btn {
+        font-size: 0.95rem;
+        padding: 0.65rem 1rem;
+    }
 }
 
-#modalReporte .modal-dialog.modal-fullscreen .modal-content {
-    height: 100vh;
-    border-radius: 0;
+
+/* =========================================================
+   CELULARES
+========================================================= */
+
+@media (max-width: 768px) {
+
+    main {
+        padding: 0.75rem;
+    }
+
+    /*
+       IMPORTANTE:
+       En celular dejamos UNA tarjeta por fila.
+       Esto evita que cada tarjeta quede demasiado angosta.
+    */
+
+    .contenedor {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+
+        width: 100%;
+        margin: 0.75rem auto;
+    }
+
+    .custom-card {
+        width: 100%;
+    }
+
+    .custom-card img {
+        width: 100%;
+        aspect-ratio: 16 / 10;
+        object-fit: contain;
+    }
+
+    .custom-card .card-body {
+        padding: 1.25rem;
+    }
+
+    .custom-card p {
+        font-size: 0.95rem;
+        line-height: 1.45;
+        margin-bottom: 1.25rem;
+    }
+
+    .btn {
+        width: 140px;
+        padding: 0.65rem 1rem;
+        font-size: 0.9rem;
+    }
 }
+
+
+/* =========================================================
+   CELULARES PEQUEÑOS
+========================================================= */
+
+@media (max-width: 400px) {
+
+    main {
+        padding: 0.5rem;
+    }
+
+    .contenedor {
+        gap: 1rem;
+        margin: 0.5rem auto;
+    }
+
+    .custom-card {
+        border-radius: 12px;
+    }
+
+    .custom-card .card-body {
+        padding: 1rem;
+    }
+
+    .custom-card p {
+        font-size: 0.88rem;
+        line-height: 1.4;
+        margin-bottom: 1rem;
+    }
+
+    .btn {
+        width: 135px;
+        padding: 0.6rem 0.8rem;
+        font-size: 0.85rem;
+    }
+}
+
+
+/* =========================================================
+   ACCESIBILIDAD
+========================================================= */
+
+.btn:focus {
+    outline: 2px solid #424242;
+    outline-offset: 2px;
+}
+
+
+/* =========================================================
+   REDUCIR ANIMACIONES
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .custom-card,
+    .btn {
+        transition: none;
+    }
+
+    .btn:hover {
+        transform: none;
+    }
+}
+
 
 /* =========================================================
    MENÚ DE REPORTES
@@ -292,179 +303,17 @@ main {
     margin-bottom: 5px;
 
     background: #050505;
-    color: #FFFFFF;
+    color: white;
 
     text-decoration: none;
+
     border-radius: 6px;
 
     text-align: center;
+
     font-size: 14px;
 }
 
 .menu-reportes a:hover {
     background: #040404;
-}
-
-/* =========================================================
-   TABLETS
-========================================================= */
-
-@media (max-width: 992px) {
-
-    main {
-        padding: 1rem;
-    }
-
-    .contenedor {
-        gap: 1.5rem;
-        margin: 1rem auto 2rem;
-    }
-
-    .custom-card .card-body {
-        padding: 1.25rem;
-    }
-
-    .custom-card h2 {
-        font-size: 1.15rem;
-    }
-
-    .custom-card p {
-        font-size: 0.95rem;
-    }
-
-    .custom-card .btn {
-        font-size: 0.95rem;
-    }
-
-    #modalReporte .modal-dialog {
-        width: 97%;
-        margin: auto;
-    }
-
-}
-
-/* =========================================================
-   CELULARES
-========================================================= */
-
-@media (max-width: 768px) {
-
-    main {
-        padding: 0.75rem;
-    }
-
-    .contenedor {
-        grid-template-columns: 1fr;
-
-        gap: 1.25rem;
-
-        width: 100%;
-        margin: 0.75rem auto 1.5rem;
-    }
-
-    .custom-card {
-        width: 100%;
-    }
-
-    .imagen-reporte {
-        aspect-ratio: 16 / 9;
-        padding: 8px;
-    }
-
-    .custom-card .card-body {
-        padding: 1.25rem;
-        gap: 12px;
-    }
-
-    .custom-card h2 {
-        font-size: 1.15rem;
-    }
-
-    .custom-card p {
-        font-size: 0.95rem;
-        min-height: auto;
-        line-height: 1.5;
-    }
-
-    .custom-card .btn {
-        width: 175px;
-        padding: 0.7rem 1rem;
-        font-size: 0.9rem;
-    }
-
-    #modalReporte .modal-dialog {
-        width: 100%;
-        margin: 0;
-    }
-
-    #modalReporte .modal-content {
-        height: 100vh;
-        border-radius: 0;
-    }
-
-    #modalReporte .modal-header {
-        padding: 0.7rem;
-    }
-
-    #modalReporte .modal-title {
-        font-size: 0.95rem;
-    }
-
-    #modalReporte .btn-pantalla {
-        font-size: 0.75rem;
-        padding: 0.45rem 0.6rem;
-    }
-
-}
-
-/* =========================================================
-   CELULARES PEQUEÑOS
-========================================================= */
-
-@media (max-width: 400px) {
-
-    main {
-        padding: 0.5rem;
-    }
-
-    .contenedor {
-        gap: 1rem;
-    }
-
-    .custom-card {
-        border-radius: 12px;
-    }
-
-    .custom-card .card-body {
-        padding: 1rem;
-    }
-
-    .custom-card h2 {
-        font-size: 1.05rem;
-    }
-
-    .custom-card p {
-        font-size: 0.88rem;
-    }
-
-}
-
-/* =========================================================
-   ACCESIBILIDAD
-========================================================= */
-
-@media (prefers-reduced-motion: reduce) {
-
-    .custom-card,
-    .imagen-reporte img,
-    .custom-card .btn {
-        transition: none;
-    }
-
-    .custom-card:hover,
-    .custom-card:hover .imagen-reporte img,
-    .custom-card .btn:hover {
-        transform: none;
-    }
-
 }

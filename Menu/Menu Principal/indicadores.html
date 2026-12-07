@@ -132,192 +132,133 @@
 
     <!-- Empieza el contenido de la pagina-->     
     <main>
-      
-<div class="contenedor">
+      <!-- Comienza la creacion de tarjetas que muestran los informes estadistucos de cada CEDI-->  
+      <div class="contenedor">
+        <!-- Reporte de Llenado de canal-->
+        <div class="custom-card">
+            <img src="../../Imagenes/llenadocanal.png" alt="Imagen de ejemplo">
+            <div class="card-body">
+              
+              <p class="card-text">
+                Nivel de inventario (llenado de canal) en las agencias.   
+              </p>           
+              <a href="https://app.powerbi.com/reportEmbed?reportId=38d69ab8-ff88-47ec-9e81-c0f416f8c7c8&autoAuth=true&ctid=6a925fa6-a97b-4f69-8172-8d7f2c5a44c5"  target="_blank" class="btn">Visualizar reporte</a>
+            </div>
+        </div>
 
-    <!-- REPORTE DE LLENADO DE CANAL -->
-    <div class="custom-card">
-        <div class="imagen-reporte">
-            <img src="../../Imagenes/llenadocanal.png" alt="Reporte de llenado de canal">
+        <!-- REPORTE DE COSTO PROMEDIO-->
+        <div class="custom-card">
+            <img src="../../Imagenes/informe-costopromedio.png" alt="Imagen de ejemplo">
+            <div class="card-body">
+              
+              <p class="card-text">
+                Costos logísticos por agencia.
+              </p>
+              <a href="https://app.powerbi.com/view?r=eyJrIjoiOGUwZWNiOTYtNjhhNS00OTcxLTliMWEtZjA1MjhiNTBmMGJiIiwidCI6IjZhOTI1ZmE2LWE5N2ItNGY2OS04MTcyLThkN2YyYzVhNDRjNSIsImMiOjR9" target="_blank" class="btn">Visualizar reporte</a>
+            </div>
         </div>
-        <div class="card-body">
-            <h2>Nivel de inventario</h2>
-            <p>Nivel de inventario (llenado de canal) en las agencias.</p>
-            <button class="btn"
-                data-bs-toggle="modal"
-                data-bs-target="#modalReporte"
-                data-titulo="Nivel de inventario"
-                data-url="https://app.powerbi.com/reportEmbed?reportId=38d69ab8-ff88-47ec-9e81-c0f416f8c7c8&amp;autoAuth=true&amp;ctid=6a925fa6-a97b-4f69-8172-8d7f2c5a44c5">
-                Visualizar reporte
-            </button>
-        </div>
-    </div>
 
-    <!-- REPORTE DE COSTO PROMEDIO -->
-    <div class="custom-card">
-        <div class="imagen-reporte">
-            <img src="../../Imagenes/informe-costopromedio.png" alt="Reporte de costos promedio">
+        <!-- Reporte de estatus de órdenes de venta-->
+        <div class="custom-card">
+            <img src="../../Imagenes/Informe1 - AOPE.png" alt="Imagen de ejemplo">
+            <div class="card-body">
+              
+              <p class="card-text">
+                Órdenes de venta (SO) y su estatus, con la finalidad de darle seguimiento a los días de atraso de las unidades.
+              </p>
+              <a href="https://app.powerbi.com/view?r=eyJrIjoiNWViYTQ5M2ItY2ZiNS00YWU3LTlhMDctM2E5MWVkYjVmNzMzIiwidCI6IjZhOTI1ZmE2LWE5N2ItNGY2OS04MTcyLThkN2YyYzVhNDRjNSIsImMiOjR9" target="_blank" class="btn">Visualizar reporte</a>
+            </div>
         </div>
-        <div class="card-body">
-            <h2>Costos logísticos</h2>
-            <p>Costos logísticos por agencia.</p>
-            <button class="btn"
-                data-bs-toggle="modal"
-                data-bs-target="#modalReporte"
-                data-titulo="Costos logísticos"
-                data-url="https://app.powerbi.com/view?r=eyJrIjoiOGUwZWNiOTYtNjhhNS00OTcxLTliMWEtZjA1MjhiNTBmMGJiIiwidCI6IjZhOTI1ZmE2LWE5YjItNGY2OS04MTcyLThkN2YyYzVhNDRjNSIsImMiOjR9">
-                Visualizar reporte
-            </button>
-        </div>
-    </div>
 
-    <!-- REPORTE DE ÓRDENES DE VENTA -->
-    <div class="custom-card">
-        <div class="imagen-reporte">
-            <img src="../../Imagenes/Informe1 - AOPE.png" alt="Reporte de órdenes de venta">
+        <!-- Reporte de órdenes de traslado por estatus-->
+        <div class="custom-card">
+          <img src="../../Imagenes/Informe2 - ITOPE.png" alt="Imagen de ejemplo">
+            <div class="card-body">
+              
+              <p class="card-text">
+                Órdenes de traslado (TO) asi como al estatus en las que se encuentran.
+              </p>
+              <a href="https://app.powerbi.com/view?r=eyJrIjoiZGZhMGU0ZWMtMzBmMS00ODBjLTgwNWEtNWFjMzlkNTBiYWM2IiwidCI6IjZhOTI1ZmE2LWE5N2ItNGY2OS04MTcyLThkN2YyYzVhNDRjNSIsImMiOjR9" target="_blank" class="btn">Visualizar reporte</a>
+            </div>
+            
         </div>
-        <div class="card-body">
-            <h2>Órdenes de venta (SO)</h2>
-            <p>Consulta el estatus de las órdenes de venta y da seguimiento a los días de atraso de las unidades.</p>
-            <button class="btn"
-                data-bs-toggle="modal"
-                data-bs-target="#modalReporte"
-                data-titulo="Órdenes de venta (SO)"
-                data-url="https://app.powerbi.com/view?r=eyJrIjoiNWViYTQ5M2ItY2ZiNS00YWU3LTlhMDctM2E5MWVkYjVmNzMzIiwidCI6IjZhOTI1ZmE2LWE5YjItNGY2OS04MTcyLThkN2YyYzVhNDRjNSIsImMiOjR9">
-                Visualizar reporte
-            </button>
-        </div>
-    </div>
 
-    <!-- REPORTE DE ÓRDENES DE TRASLADO -->
-    <div class="custom-card">
-        <div class="imagen-reporte">
-            <img src="../../Imagenes/Informe2 - ITOPE.png" alt="Reporte de órdenes de traslado">
+        <!-- REPORTE DE ACTIVACIONES-->
+        <div class="custom-card">
+            <img src="../../Imagenes/informe5-activadores.png" alt="Imagen de ejemplo">
+            <div class="card-body">
+              
+              <p class="card-text">
+                Activaciones de cada centro de distribución.
+              </p>
+              <a href="https://app.powerbi.com/view?r=eyJrIjoiMTY2NWJkMDktYTk3Yi00MTJjLTk3ZmYtNDE5NGU5MTczOGNiIiwidCI6IjZhOTI1ZmE2LWE5N2ItNGY2OS04MTcyLThkN2YyYzVhNDRjNSIsImMiOjR9" target="_blank" class="btn">Visualizar reporte</a>
+            </div>
         </div>
-        <div class="card-body">
-            <h2>Órdenes de traslado (TO)</h2>
-            <p>Consulta las órdenes de traslado y el estatus en el que se encuentran.</p>
-            <button class="btn"
-                data-bs-toggle="modal"
-                data-bs-target="#modalReporte"
-                data-titulo="Órdenes de traslado (TO)"
-                data-url="https://app.powerbi.com/view?r=eyJrIjoiZGZhMGU0ZWMtMzBmMS00ODBjLTgwNWEtNWFjMzlkNTBiYWM2IiwidCI6IjZhOTI1ZmE2LWE5YjItNGY2OS04MTcyLThkN2YyYzVhNDRjNSIsImMiOjR9">
-                Visualizar reporte
-            </button>
-        </div>
-    </div>
 
-    <!-- REPORTE DE ACTIVACIONES -->
-    <div class="custom-card">
-        <div class="imagen-reporte">
-            <img src="../../Imagenes/informe5-activadores.png" alt="Reporte de activaciones">
+        <!-- REPORTE DE RECUPERACIONES-->
+        <div class="custom-card">
+            <img src="../../Imagenes/reporte_recuperaciones.png" alt="Imagen de ejemplo">
+            <div class="card-body">
+              
+              <p class="card-text">
+                Recuperación de estrcuturas de metal de  cada centro de distribución.
+              </p>
+              <a href="https://app.powerbi.com/view?r=eyJrIjoiNTQ1NTAxMWQtMjBhYS00Mzk1LTlkMjItNDkzN2NhMzAxN2U1IiwidCI6IjZhOTI1ZmE2LWE5N2ItNGY2OS04MTcyLThkN2YyYzVhNDRjNSIsImMiOjR9" target="_blank" class="btn">Visualizar reporte</a>
+            </div>
         </div>
-        <div class="card-body">
-            <h2>Activaciones</h2>
-            <p>Consulta el desempeño y las activaciones de cada centro de distribución.</p>
-            <button class="btn"
-                data-bs-toggle="modal"
-                data-bs-target="#modalReporte"
-                data-titulo="Activaciones"
-                data-url="https://app.powerbi.com/view?r=eyJrIjoiMTY2NWJkMDktYTk3Yi00MTJjLTk3ZmYtNDE5NGU5MTczOGNiIiwidCI6IjZhOTI1ZmE2LWE5YjItNGY2OS04MTcyLThkN2YyYzVhNDRjNSIsImMiOjR9">
-                Visualizar reporte
-            </button>
-        </div>
-    </div>
 
-    <!-- REPORTE DE RECUPERACIONES -->
-    <div class="custom-card">
-        <div class="imagen-reporte">
-            <img src="../../Imagenes/reporte_recuperaciones.png" alt="Reporte de recuperaciones">
+        <!-- REPORTE DE REPARACIONES-->
+        <div class="custom-card">
+            <img src="../../Imagenes/reporte_reparaciones.png" alt="Imagen de ejemplo">
+            <div class="card-body">
+              
+              <p class="card-text">
+                Eficiencia del proceso de reparación.
+              </p>
+              <a href="https://app.powerbi.com/view?r=eyJrIjoiMzlhNDNkZGMtNWRlZi00NzdlLWJjMzQtMmQyNmI5MDc2YzM5IiwidCI6IjZhOTI1ZmE2LWE5N2ItNGY2OS04MTcyLThkN2YyYzVhNDRjNSIsImMiOjR9" target="_blank" class="btn">Visualizar reporte</a>
+            </div>
         </div>
-        <div class="card-body">
-            <h2>Recuperaciones</h2>
-            <p>Consulta la recuperación de estructuras de metal de cada centro de distribución.</p>
-            <button class="btn"
-                data-bs-toggle="modal"
-                data-bs-target="#modalReporte"
-                data-titulo="Recuperaciones"
-                data-url="https://app.powerbi.com/view?r=eyJrIjoiNTQ1NTAxMWQtMjBhYS00Mzk1LTlkMjItNDkzN2NhMzAxN2U1IiwidCI6IjZhOTI1ZmE2LWE5YjItNGY2OS04MTcyLThkN2YyYzVhNDRjNSIsImMiOjR9">
-                Visualizar reporte
-            </button>
-        </div>
-    </div>
 
-    <!-- REPORTE DE REPARACIONES -->
-    <div class="custom-card">
-        <div class="imagen-reporte">
-            <img src="../../Imagenes/reporte_reparaciones.png" alt="Reporte de reparaciones">
-        </div>
-        <div class="card-body">
-            <h2>Reparaciones</h2>
-            <p>Consulta los indicadores de eficiencia del proceso de reparación.</p>
-            <button class="btn"
-                data-bs-toggle="modal"
-                data-bs-target="#modalReporte"
-                data-titulo="Reparaciones"
-                data-url="https://app.powerbi.com/view?r=eyJrIjoiMzlhNDNkZGMtNWRlZi00NzdlLWJjMzQtMmQyNmI5MDc2YzM5IiwidCI6IjZhOTI1ZmE2LWE5YjItNGY2OS04MTcyLThkN2YyYzVhNDRjNSIsImMiOjR9">
-                Visualizar reporte
-            </button>
-        </div>
-    </div>
+        
 
-</div>
+        
 
+        <!-- Análisis financiero -->
+        <!-- <div class="custom-card">
+            <img src="../../Imagenes/Informe3-AnalisisFinanciero.png" alt="Imagen de ejemplo">
+            <div class="card-body">
+              
+              <p class="card-text">
+                Gasto mensual de las órdenes de compra (PO).
+              </p>
+              <a href="https://app.powerbi.com/view?r=eyJrIjoiODRmNTQzMGMtMjliYi00ZmQ1LWI5YjItN2U5ZDA3MzUzYWEwIiwidCI6IjZhOTI1ZmE2LWE5N2ItNGY2OS04MTcyLThkN2YyYzVhNDRjNSIsImMiOjR9" target="_blank" class="btn">Visualizar reporte</a>
+            </div>
+        </div>  -->
+
+        <!-- Planta a CEDIS Nacionales-->
+         <!--<div class="custom-card">
+            <img src="../../Imagenes/informe-plantacedis.png" alt="Imagen de ejemplo">
+            <div class="card-body">
+              
+              <p class="card-text">
+                Estatus de las llegadas de la mercancia a los cedis.
+              </p>
+              <a href="https://app.powerbi.com/reportEmbed?reportId=70123824-59f2-4452-99fc-b08a313f9347&autoAuth=true&ctid=6a925fa6-a97b-4f69-8172-8d7f2c5a44c5" target="_blank" class="btn">Visualizar reporte</a>
+            </div>
+        </div> -->
+
+
+       
+
+
+       
+
+          
+      </div>
 
 
 
     </main> 
-
-
-<!-- VENTANA DE VISUALIZACIÓN DE POWER BI -->
-<div class="modal fade" id="modalReporte" tabindex="-1"
-     aria-labelledby="tituloModalReporte" aria-hidden="true">
-
-    <div class="modal-dialog modal-xl modal-dialog-centered">
-
-        <div class="modal-content">
-
-            <div class="modal-header">
-
-                <h5 class="modal-title" id="tituloModalReporte">
-                    Reporte de indicadores
-                </h5>
-
-                <div class="d-flex align-items-center gap-2">
-
-                    <button type="button"
-                            class="btn btn-pantalla"
-                            id="btnPantallaCompleta">
-                        Pantalla completa
-                    </button>
-
-                    <button type="button"
-                            class="btn-close"
-                            data-bs-dismiss="modal"
-                            aria-label="Cerrar">
-                    </button>
-
-                </div>
-
-            </div>
-
-            <div class="modal-body p-0">
-
-                <iframe
-                    id="iframeReporte"
-                    title="Reporte Power BI"
-                    src="about:blank"
-                    allowfullscreen="true"
-                    loading="lazy">
-                </iframe>
-
-            </div>
-
-        </div>
-
-    </div>
-</div>
-
 
     <!-- Pie de pagina el cual contiene un texto de privacidad y divulgacion-->
     <footer>
@@ -355,63 +296,7 @@ if (usuarioActual === usuarioBloqueado) {
 
 </script>
 
-
-// =====================================================
-// VISUALIZACIÓN DE REPORTES POWER BI
-// =====================================================
-<script>
-const modalReporte = document.getElementById("modalReporte");
-const iframeReporte = document.getElementById("iframeReporte");
-const tituloModal = document.getElementById("tituloModalReporte");
-const btnPantalla = document.getElementById("btnPantallaCompleta");
-
-const dialogoReporte = modalReporte.querySelector(".modal-dialog");
-
-// Cargar reporte seleccionado
-modalReporte.addEventListener("show.bs.modal", function (event) {
-
-    const boton = event.relatedTarget;
-
-    const url = boton.getAttribute("data-url");
-    const titulo = boton.getAttribute("data-titulo");
-
-    tituloModal.textContent = titulo;
-
-    iframeReporte.src = url;
-
-    // Iniciar en modo ventana
-    dialogoReporte.classList.remove("modal-fullscreen");
-    btnPantalla.textContent = "Pantalla completa";
-
-});
-
-// Activar y desactivar pantalla completa
-btnPantalla.addEventListener("click", function () {
-
-    const pantallaCompleta =
-        dialogoReporte.classList.toggle("modal-fullscreen");
-
-    btnPantalla.textContent = pantallaCompleta
-        ? "Salir de pantalla completa"
-        : "Pantalla completa";
-
-});
-
-// Limpiar iframe al cerrar
-modalReporte.addEventListener("hidden.bs.modal", function () {
-
-    iframeReporte.src = "about:blank";
-
-    dialogoReporte.classList.remove("modal-fullscreen");
-
-    btnPantalla.textContent = "Pantalla completa";
-
-});
-</script>
-
-
 <script src="../../Script/permisos.js"></script>
-
 
   </body>
 </html>
